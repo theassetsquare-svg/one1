@@ -19,7 +19,7 @@ jobs:
           set -e
           H=$(curl -sL https://one1-3md.pages.dev/)
           echo "$H" | grep -q "38세 이상" || { echo "MISSING 38세 이상"; exit 1; }
-          echo "$H" | grep -q "010-8677-1258\|01086771258" || { echo "MISSING phone"; exit 1; }
+          echo "$H" | grep -q "광고문의 카카오톡 besta12\|광고문의 카카오톡 besta12" || { echo "MISSING phone"; exit 1; }
           echo "$H" | grep -q "교통비" || { echo "MISSING 교통비"; exit 1; }
           echo "$H" | grep -q "맥주" || { echo "MISSING 맥주"; exit 1; }
           echo "OK content"
