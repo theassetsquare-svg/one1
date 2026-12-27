@@ -23,8 +23,8 @@ night.PAGES.forEach((p) => add(p.name, p.nameB));
 start.PAGES.forEach((p) => add(p.name, p.nameB));
 add('대전원나이트', '대전 원나이트');
 
-const TEL_OWNER = Object.fromEntries(Object.entries(ADVERTISERS).map(([v, a]) => [a.tel.replace(/-/g, ''), v]));
-const NICK_OWNER = Object.fromEntries(Object.entries(ADVERTISERS).map(([v, a]) => [a.nick, v]));
+const TEL_OWNER = Object.fromEntries(Object.entries(ADVERTISERS).filter(([, a]) => a.tel).map(([v, a]) => [a.tel.replace(/-/g, ''), v]));
+const NICK_OWNER = Object.fromEntries(Object.entries(ADVERTISERS).filter(([, a]) => a.nick).map(([v, a]) => [a.nick, v]));
 
 /* ── 페이지 목록: 파일 → {url, 자기 가게이름, 허브 여부} ──
    ★ 2026-08-24 — 주소교체로 파일 이름이 info.html → info-1.html 로 바뀌었는데
