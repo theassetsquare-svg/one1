@@ -9,7 +9,7 @@ const KAKAO = 'besta12';
 const ADVERTISERS = {
   '불광동호박나이트': { nick: null, tel: null },
   '청담나이트': { nick: '펩시맨', tel: '010-5655-4866' },
-  '대전세븐나이트': { nick: '영탁', tel: '010-7770-0869' },
+  '대전세븐나이트': { nick: null, tel: null },
   '파주야당스카이돔나이트': { nick: '딸기', tel: '010-3447-0963' },   // 2026-09-02 신규
   '답십리미라클나이트': { nick: null, tel: null },
   '부산아시아드나이트': { nick: null, tel: null },

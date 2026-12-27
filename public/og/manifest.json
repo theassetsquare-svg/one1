@@ -1136,15 +1136,15 @@
     "venue": "대전세븐나이트",
     "category": "A",
     "advertiser": {
-      "nick": "영탁",
-      "tel": "010-7770-0869"
+      "nick": "광고문의",
+      "tel": "카톡 besta12"
     },
-    "heroText": "010-7770-0869",
+    "heroText": "카톡 besta12",
     "heroRole": "전화번호",
     "drawnTexts": [
       "대전세븐나이트",
-      "영탁",
-      "010-7770-0869",
+      "광고문의",
+      "카톡 besta12",
       "광고문의 카톡 besta12"
     ],
     "texts": [
@@ -1162,7 +1162,7 @@
       },
       {
         "role": "닉네임",
-        "text": "영탁",
+        "text": "광고문의",
         "hero": false,
         "targetWidthPct": 46,
         "pathWidthPx": 496.8,
@@ -1174,7 +1174,7 @@
       },
       {
         "role": "전화번호",
-        "text": "010-7770-0869",
+        "text": "카톡 besta12",
         "hero": true,
         "targetWidthPct": 95.5,
         "pathWidthPx": 1031.4,
@@ -1663,15 +1663,15 @@
     "venue": "대전세븐나이트",
     "category": "A",
     "advertiser": {
-      "nick": "영탁",
-      "tel": "010-7770-0869"
+      "nick": "광고문의",
+      "tel": "카톡 besta12"
     },
-    "heroText": "010-7770-0869",
+    "heroText": "카톡 besta12",
     "heroRole": "전화번호",
     "drawnTexts": [
       "대전세븐나이트",
-      "영탁",
-      "010-7770-0869",
+      "광고문의",
+      "카톡 besta12",
       "광고문의 카톡 besta12"
     ],
     "texts": [
@@ -1689,7 +1689,7 @@
       },
       {
         "role": "닉네임",
-        "text": "영탁",
+        "text": "광고문의",
         "hero": false,
         "targetWidthPct": 46,
         "pathWidthPx": 496.8,
@@ -1701,7 +1701,7 @@
       },
       {
         "role": "전화번호",
-        "text": "010-7770-0869",
+        "text": "카톡 besta12",
         "hero": true,
         "targetWidthPct": 95.5,
         "pathWidthPx": 1031.4,
