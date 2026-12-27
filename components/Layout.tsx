@@ -14,7 +14,7 @@ const 광고고지 = [
 ];
 const 안내고지 = [
   "만 19세 이상 이용 가능한 성인 업소 안내입니다. 업소와 제휴 관계가 없는 정보 페이지입니다.",
-  "성인(만 19세 이상)만 이용할 수 있는 곳을 다룹니다. 업소와 광고·제휴 관계가 없습니다.",
+  "성인(만 19세 이상)만 이용할 수 있는 곳을 다룹니다. 업소와 제휴 관계가 없습니다.",
   "이 글은 만 19세 이상 성인 대상 업소 안내이며, 업소와 아무런 관계가 없습니다.",
   "만 19세 미만은 출입할 수 없습니다. 공개 자료만 정리한 제3자 안내 페이지입니다.",
   "성인 전용 업소를 다루는 안내입니다. 업소로부터 대가를 받지 않았습니다.",
@@ -127,7 +127,7 @@ export default function Layout({ children, callBar = 'kakao', brand = 'daejeon' 
             <p className="footer-k">BULGWANG HOBAK NIGHT</p>
             <p>불광동호박나이트 안내 페이지 · 서울 은평구 불광동</p>
             <p>불광역 인근 · 부킹 · 룸 · 단체 · 신분증 확인</p>
-            <p className="footer-copy">© 2026 불광동호박나이트 · 본 페이지는 업소의 안내 페이지입니다</p>
+            <p className="footer-copy">© 2026 불광동호박나이트 · 공개 자료를 모은 안내 페이지입니다</p>
           </div>
         ) : (
           <div className="footer-inner">
@@ -140,7 +140,7 @@ export default function Layout({ children, callBar = 'kakao', brand = 'daejeon' 
             <p className="footer-copy">© 2026 대전원나이트 · 본 사이트는 업소의 공식 안내 페이지입니다</p>
           </div>
         )}
-              <p style={{ margin: "8px 0 0", fontSize: 13, lineHeight: 1.7, color: "#9aa0a6" }}>{안내고지고르기(router.asPath, callBar === 'phone')}</p>
+              <p style={{ margin: "8px 0 0", fontSize: 13, lineHeight: 1.7, color: "#9aa0a6" }}>{안내고지고르기(router.asPath, false)}</p>
         {router.pathname !== '/' ? (
           <p className="cafe-link" style={{ margin: "14px 0 0", fontSize: 14, lineHeight: 1.7 }}><a href="https://nolcool.com/cafe/?utm_source=f&utm_medium=site_link&utm_campaign=cafe" rel="noopener">놀쿨 카페 안내 →</a></p>
         ) : null}
