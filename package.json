@@ -6,6 +6,7 @@
     "dev": "next dev",
     "prebuild": "node scripts/build-night.js && node scripts/build-start.js && node scripts/generate-icons.js && node scripts/generate-og.js && node scripts/compress-og.js",
     "build": "next build",
+    "postbuild": "(node scripts/rss-from-out.mjs out || true)",
     "start": "next start",
     "images": "node scripts/generate-icons.js && node scripts/generate-og.js && node scripts/compress-og.js",
     "gates": "node scripts/audit-thumbs.js out && node scripts/audit-gates.js out"
