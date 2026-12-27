@@ -33,9 +33,7 @@ function 안내고지고르기(씨: unknown, 광고쪽?: boolean) {
 
 
 const KAKAO_ID = 'besta12';
-const HOBAK_TEL = '010 2221 1937';
-const HOBAK_TEL_HREF = 'tel:+821022211937';
-const HOBAK_MANAGER = '손흥민';
+/* 2026-12-20 대표님 — 불광동호박나이트는 광고문의. 담당 이름 · 번호를 싣지 않는다 */
 
 /* 상단 로고 — 페이지 주체 가게이름 1개만 노출한다 */
 const LOGO = {
@@ -150,14 +148,12 @@ export default function Layout({ children, callBar = 'kakao', brand = 'daejeon' 
       {callBar === 'phone' ? (
         <a
           className="call-bar call-bar-phone"
-          href={HOBAK_TEL_HREF}
-          aria-label={`불광동호박나이트 예약문의 ${HOBAK_MANAGER} ${HOBAK_TEL} 전화 걸기`}
         >
           <span className="call-bar-icon" aria-hidden="true">
-            📞
+            💬
           </span>
           <span className="call-bar-text">
-            예약문의 {HOBAK_MANAGER} {HOBAK_TEL}
+            광고문의 카톡 besta12
           </span>
         </a>
       ) : (
